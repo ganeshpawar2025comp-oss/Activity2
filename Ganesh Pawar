@@ -1,0 +1,59 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int i;
+    int fail = 0;
+    float sum = 0;
+    float marks[5];
+    float avg;
+
+    printf("Enter marks of M1: ");
+    scanf("%f", &marks[0]);
+
+    printf("Enter marks of AP: ");
+    scanf("%f", &marks[1]);
+
+    printf("Enter marks of FPL: ");
+    scanf("%f", &marks[2]);
+
+    printf("Enter marks of BET: ");
+    scanf("%f", &marks[3]);
+
+    printf("Enter marks of EG: ");
+    scanf("%f", &marks[4]);
+
+    for(i = 0; i < 5; i++)
+    {
+        sum = sum + marks[i];
+        if(marks[i] <= 40)
+            fail = 1;   
+            
+    }
+
+    avg = sum / 5;
+    printf("Average marks = %f\n", avg);
+    
+
+    if(fail == 1)
+        printf("Grade: F \n");
+    else if(avg >= 86)
+        printf("Grade: A\n");
+    else if(avg >= 71)
+        printf("Grade: B\n");
+    else if(avg >= 56)
+        printf("Grade: C\n");
+    else if(avg >= 41)
+        printf("Grade: D\n");
+    else
+        printf("Grade: F\n");
+
+    return 0;
+}
+
+
+
+
+
+
